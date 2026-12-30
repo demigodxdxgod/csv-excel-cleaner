@@ -1,0 +1,10 @@
+name,email,phone,organization,amount,created_at,stage,source
+  bob smith ,BOB.SMITH@EXAMPLE.COM,415-555-0199,Northwind LLC,"$950.00",2026-02-02,active,Feb import
+Henry   Ford,henry.ford@example.com,313.555.0166, motor works ,"$4,500.75",Feb 05 2026,won,Annual contract
+iris west,iris.west@example.io,+1 (646) 555-0124,central news,"$780",2026-02-11,LEAD,Webinar lead
+   ,   ,   ,   ,   ,   ,   ,
+jack ryan,jack.ryan@example.com,7035550155,cia analytics,"$2,150.00",02/14/2026,active,Inbound request
+karen page,karen.page@@example.com,212-555-0144,bulletin media,"$600",2026-02-18,lead,Typo in email
+liam neeson,liam.neeson@example.co.uk,+44 20 7946 0958,taken ltd,"$1,320.50",19-02-2026,pending,UK phone number
+henry ford,henry.ford@example.com,3135550166,Motor Works,4500.75,2026-02-05,WON,Duplicate row in Feb export
+mia wallace,mia.wallace@example.com,323 555 0190,pulp studios,"$1,100.00",2026-02-24,ACTIVE,Ready for invoice

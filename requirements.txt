@@ -1,0 +1,2 @@
+# Optional: enables reading .xlsx files and exporting styled multi-sheet Excel reports
+openpyxl>=3.1.2

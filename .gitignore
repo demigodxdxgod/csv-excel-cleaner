@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+output/
+*.xlsx
+!sample_data/*.xlsx
+LISTINGS.md

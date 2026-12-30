@@ -1,0 +1,10 @@
+Full Name,E-mail Address,Phone Number,Company,Deal Value,Signup Date,Status,Notes
+  alice   johnson ,ALICE.JOHNSON@EXAMPLE.COM,(415) 555-0142,  acme corp ,"$1,250.00",2026-01-04,active,Referred by Bob
+bob smith,bob.smith@example.com,415.555.0199,Northwind LLC,USD 900,01/15/2026,Active,
+"",,, , , , ,
+  carol   white,Carol.White@Example.org,+1 212-555-0188,globex inc,"$ 2,400.50",Jan 20 2026,lead,Needs follow-up
+ALICE JOHNSON,alice.johnson@example.com,415-555-0142,Acme Corp,1250,2026/01/04,ACTIVE,Duplicate entry from web form
+dave miller,dave.miller@bad-email,555-01-23,initech,"$450.00",2026-01-22,lead,Broken email format
+  eva   green ,eva.green@example.net,3105550177,Umbrella Co,"$3,100",25-01-2026,WON,Closed via demo call
+frank castle,FRANK@EXAMPLE.COM,206 555 0111,stark labs,N/A,2026-01-28,pending,Missing deal value
+grace hopper,,650-555-0133,navy tech,"$1,800.25",not-a-date,active,Missing email and bad date
